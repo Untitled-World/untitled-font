@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-font",
+  "kind": "font",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T07:43:35.140126+00:00",
+  "bundleCount": 1,
+  "fileCount": 2,
+  "totalBytes": 6195983,
+  "files": [
+    {
+      "path": "common/FOT-RodinNTLGPro-EB-OnDemand Atlas.png",
+      "bundleName": "font/common",
+      "sha256": "71e3cda953c4d6a7670994f485dfd765cc49c25339404f643a3968dd536b8ae3",
+      "size": 3146978,
+      "width": 4096,
+      "height": 2048
+    },
+    {
+      "path": "common/FOT-RodinNTLGPro-DB-OnDemand Atlas.png",
+      "bundleName": "font/common",
+      "sha256": "0d5a8cca66d5ddf602500d7f1bcafd36b1759309d1c3e1c077e1b775198b63b2",
+      "size": 3049005,
+      "width": 4096,
+      "height": 2048
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/font/common",
+      "bundleName": "font/common",
+      "sha256": "73ce00d70d0c5d12b81449c45ff69608b08a135c1e932d0bc3710a3d55b58d35",
+      "size": 5469772
+    }
+  ],
+  "bundleBytes": 5469772
+}
